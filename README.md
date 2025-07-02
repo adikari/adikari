@@ -10,7 +10,7 @@ colors
 </h3>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Polyglot%20software%20Engineer%3B10%2B%20years%20of%20experience%3BSpecialised%20in%20Serverless%20and%20AWS%3BProud%20father%20of%20twin%20daughters;Learn%20all%20the%20things&center=true&width=440&height=45&color=F7D767&vCenter=true&size=22"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Polyglot%20software%20Engineer%3B18%2B%20years%20of%20experience%3BFather%20of%20twin%20daughters;Learn%20all%20the%20things&center=true&width=440&height=45&color=F7D767&vCenter=true&size=22"></a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ colors
 <hr />
 
 <p align="left">
-I am a polyglot software engineer with 10+ years of experience working in various stacks. I use my software development skills to solve problems in meaningful ways while focusing on User Experience and Usability. I am passionate about programming and am always looking to sharpen my skills or acquire new ones.
+I am a polyglot software engineer with 18+ years of experience working in various stacks and industry. I use my software development skills to solve problems in meaningful ways while focusing on User Experience and Usability. I am passionate about programming and am always looking to sharpen my skills or acquire new ones.
 
 These days I am mostly working in AWS, Serverless and React. Other than my day job, I spend most of my time working on personal and open source projects.
 
@@ -166,7 +166,7 @@ CSS                      1 repo              ░░░░░░░░░░░�
       <li><b>Terminal: </b> Kitty with Tmux</li>
       <li><b>Code Editor:</b> Neo Vim</li>
   <li><b>Language / Frameworks:</b> Javascript / Typescript, Nodejs, Go, Nextjs</li>
-      <li><b>To Stay Updated:</b> Dev.to, Medium, Twitter, Github.</li>
+      <li><b>To Stay Updated:</b> X, Internet, Books</li>
       <br />
     💻&nbsp; Checkout My Dotfiles Configrations <a href="https://github.com/adikari/dotfiles">Here</a>.
   </ul>
